@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>載入中…</title>
+  <!-- 主機的基本樣式（所有主題共用） -->
+  <link rel="stylesheet" href="engine/base.css">
+  <!-- 主題樣式：由 core.js 依照 ?theme= 自動填入 -->
+  <link rel="stylesheet" id="theme-style">
+</head>
+<body>
+  <!-- 主選單：內容由 core.js 依照各段落自動產生 -->
+  <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">☰ 選單</button>
+  <nav id="site-nav" class="site-nav" hidden>
+    <ul></ul>
+  </nav>
+
+  <!-- 所有段落都會被組裝到這裡 -->
+  <main id="app"></main>
+
+  <!-- type="module" 讓我們可以用 import / export（ES Modules） -->
+  <script type="module" src="engine/core.js"></script>
+</body>
+</html>

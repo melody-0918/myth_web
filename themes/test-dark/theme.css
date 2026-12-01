@@ -1,0 +1,9 @@
+/* 測試主題（深色）—— 和 test 主題比較：只有這些數值不同 */
+:root {
+  --color-bg: #16130f;
+  --color-text: #e9e2d4;
+  --color-main: #e0a64a;
+  --color-accent: #f0c27a;
+  --color-surface: #24201a;
+  --color-line: #4a4033;
+}

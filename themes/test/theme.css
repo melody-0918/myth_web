@@ -1,0 +1,9 @@
+/* 測試主題（淺色）—— 只填變數，不寫任何版面規則 */
+:root {
+  --color-bg: #fbfaf7;
+  --color-text: #2b2b2b;
+  --color-main: #1f3a5f;
+  --color-accent: #3d6fa8;
+  --color-surface: #ffffff;
+  --color-line: #d8d4cc;
+}

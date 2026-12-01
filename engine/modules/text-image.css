@@ -1,0 +1,18 @@
+.m-ti {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(var(--space) * 2);
+  align-items: center;
+}
+.m-ti--reverse .m-ti__fig { order: 2; }
+.m-ti--text-only { grid-template-columns: 1fr; max-width: 720px; }
+.m-ti__fig { margin: 0; }
+.m-ti__fig img { border-radius: var(--radius); width: 100%; }
+.m-ti__fig figcaption { font-size: .85rem; margin-top: .5rem; opacity: .75; }
+.m-ti__text h2 { margin-top: 0; }
+
+/* 手機：改成上下排列 */
+@media (max-width: 720px) {
+  .m-ti { grid-template-columns: 1fr; }
+  .m-ti--reverse .m-ti__fig { order: 0; }
+}

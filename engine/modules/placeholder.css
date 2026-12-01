@@ -1,0 +1,11 @@
+.m-ph {
+  min-height: 40vh;
+  border: 3px dashed #999;
+  border-radius: var(--radius);
+  background: repeating-linear-gradient(45deg, #eee, #eee 12px, #e4e4e4 12px, #e4e4e4 24px);
+  color: #333;
+  padding: var(--space);
+}
+.m-ph__label { font-weight: bold; font-size: 1.2rem; }
+.m-ph pre { white-space: pre-wrap; font-size: .8rem; background: #fff; padding: 1rem; }
+.m-ph__err { font-size: .85rem; opacity: .7; }

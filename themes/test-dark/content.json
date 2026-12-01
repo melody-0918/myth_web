@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "測試主題（深色）",
+    "lang": "zh-Hant"
+  },
+  "sections": [
+    {
+      "id": "cover",
+      "title": "封面",
+      "module": "hero",
+      "data": {
+        "title": "第二片卡帶",
+        "subtitle": "同一台主機、不同的內容和配色",
+        "hint": "往下滑動"
+      }
+    },
+    {
+      "id": "about",
+      "title": "說明",
+      "module": "text-image",
+      "data": {
+        "heading": "換主題不用改程式",
+        "body": "這個主題只換了 content.json 和 theme.css，engine 資料夾一行都沒動。"
+      }
+    },
+    {
+      "id": "list",
+      "title": "兩張卡片",
+      "module": "cards",
+      "data": {
+        "items": [
+          { "title": "只有兩張", "summary": "同一個卡片積木，數量不同也能用" },
+          { "title": "第二張", "summary": "排版會自動調整" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+/* 只用 .m-hero 開頭的名稱，避免影響別的積木 */
+.block--hero { padding: 0; }
+.m-hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  text-align: center; padding: var(--space);
+  background: var(--color-surface) center / cover no-repeat;
+  position: relative;
+}
+.m-hero h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); margin: 0; }
+.m-hero__sub { font-size: 1.25rem; margin-top: 1rem; }
+.m-hero__hint {
+  position: absolute; bottom: 2rem;
+  font-size: .95rem; letter-spacing: .2em;
+  animation: m-hero-bounce 2s infinite;
+}
+@keyframes m-hero-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .m-hero__hint { animation: none; }
+}

@@ -1,0 +1,23 @@
+.m-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space);
+  margin-top: var(--space);
+  align-items: start;
+}
+.m-cards__card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  padding: var(--space);
+}
+.m-cards__card img { border-radius: calc(var(--radius) / 2); margin-bottom: 1rem; }
+.m-cards__card h3 { margin: 0 0 .5rem; }
+.m-cards__summary { margin: 0; }
+.m-cards__more {
+  margin-top: 1rem; padding: .35rem .9rem;
+  background: transparent; color: var(--color-accent);
+  border: 1px solid var(--color-accent); border-radius: var(--radius);
+  font: inherit; cursor: pointer;
+}
+.m-cards__body { margin-top: .75rem; }

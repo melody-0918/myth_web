@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "測試主題（淺色）",
+    "lang": "zh-Hant"
+  },
+  "sections": [
+    {
+      "id": "cover",
+      "title": "封面",
+      "module": "hero",
+      "data": {
+        "title": "測試主題",
+        "subtitle": "這是假內容，用來確認主機能正常運作",
+        "hint": "往下滑動"
+      }
+    },
+    {
+      "id": "unit1",
+      "title": "第一單元（圖文並排）",
+      "module": "text-image",
+      "data": {
+        "heading": "圖文並排積木",
+        "body": [
+          "這是一段假文字。真正的內容之後會由 A 的試算表轉換過來。",
+          "沒有圖片時，這個積木會自動變成只有文字的版面。"
+        ]
+      }
+    },
+    {
+      "id": "unit2",
+      "title": "第二單元（卡片）",
+      "module": "cards",
+      "data": {
+        "heading": "卡片積木",
+        "intro": "卡片數量不限，加幾張都可以。",
+        "items": [
+          { "title": "卡片一", "summary": "一句話摘要", "body": ["點開後才看得到的內文。"] },
+          { "title": "卡片二", "summary": "一句話摘要", "body": ["第二張卡片的內文。"] },
+          { "title": "卡片三", "summary": "沒有 body 就不會出現展開按鈕" }
+        ]
+      }
+    },
+    {
+      "id": "unit3",
+      "title": "第三單元（尚未完成的積木）",
+      "module": "map",
+      "data": {
+        "points": [
+          { "name": "地點 A", "x": 50, "y": 40 },
+          { "name": "地點 B", "x": 70, "y": 30 }
+        ]
+      }
+    }
+  ]
+}
